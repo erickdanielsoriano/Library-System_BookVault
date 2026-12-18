@@ -81,10 +81,8 @@ npm --version
 
 ### 1. Clone the repository
 
-Replace `YOUR-USERNAME` with the GitHub account that owns the repository:
-
 ```bash
-git clone https://github.com/YOUR-USERNAME/bookvault-library-management-system.git
+git clone https://github.com/erickdanielsoriano/bookvault-library-management-system.git
 cd bookvault-library-management-system
 ```
 
@@ -226,8 +224,6 @@ bookvault-library-management-system/
 
 ## Academic Project Information
 
-Update the details below before publishing the repository:
-
 | Item | Details |
 |---|---|
 | Project Name | BookVault – Library Management System |
@@ -236,8 +232,10 @@ Update the details below before publishing the repository:
 | Institution | Eastern Visayas State University (EVSU) |
 | Instructor / Adviser | OGRIMEN, VIENMAR S. |
 | Academic Year | 2026-2027 |
-| Repository | |
+| Repository | https://github.com/erickdanielsoriano/Library-System_BookVault |
 
 ## License
 
-Specify the license that applies to this academic project before distributing it publicly. If this project is for class submission only, follow your instructor's and institution's requirements for code ownership and redistribution.
+### License
+
+This project was developed for academic purposes as part of a BS Information Technology project. The use, modification, and distribution of this project should follow the academic policies and requirements of the institution and instructor. Permission should be obtained from the project developer before redistributing or using the project for purposes beyond academic evaluation.
