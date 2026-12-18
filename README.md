@@ -212,29 +212,7 @@ bookvault-library-management-system/
 └── README.md            # Project documentation
 ```
 
-## Screenshots
-
-Add screenshots of the current BookVault interface to the repository so visitors can see the system. A suggested folder structure is:
-
-```text
-docs/
-└── screenshots/
-    ├── login.png
-    ├── register.png
-    ├── dashboard.png
-    ├── books.png
-    ├── categories.png
-    ├── members.png
-    └── transactions.png
-```
-
-After adding those image files, you can display them here using Markdown, for example:
-
-```markdown
-![BookVault Dashboard](docs/screenshots/dashboard.png)
-```
-
-Use screenshots with sample or anonymized data. Do not publish real member contact details, passwords, or other private information.
+## System Screenshots
 
 ## Security Notes
 
