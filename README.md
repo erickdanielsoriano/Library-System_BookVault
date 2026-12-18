@@ -231,12 +231,12 @@ Update the details below before publishing the repository:
 | Item | Details |
 |---|---|
 | Project Name | BookVault – Library Management System |
-| Student / Developer | [Your name / group members] |
-| Course / Program | [Your course / section] |
-| Institution | [Your school] |
-| Instructor / Adviser | [Instructor's name] |
-| Academic Year | [Academic year] |
-| Repository | [Add your GitHub repository URL] |
+| Student / Developer | Erick Daniel P. Soriano |
+| Course / Program | BS in Information Technology |
+| Institution | Eastern Visayas State University (EVSU) |
+| Instructor / Adviser | OGRIMEN, VIENMAR S. |
+| Academic Year | 2026-2027 |
+| Repository | |
 
 ## License
 
