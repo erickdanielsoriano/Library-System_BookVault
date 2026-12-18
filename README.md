@@ -235,8 +235,7 @@ Library-System_BookVault/
 ##System Screenshots
 
 ### Login Page
-![BookVault Login](<img width="1908" height="955" alt="login" src="https://github.com/user-attachments/assets/ce91ade2-8fd3-4988-b0f3-15815563b9fc" />
-)
+![BookVault Login](screenshots/login.png)
 
 ### Dashboard
 ![BookVault Dashboard](screenshots/dashboard.png)
