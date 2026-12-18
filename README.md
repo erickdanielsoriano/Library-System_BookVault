@@ -238,25 +238,32 @@ Library-System_BookVault/
 ## System Screenshots
 
 ### Login Page
-![BookVault Login](screenshots/login.png)
+![BookVault Login](<img width="1908" height="955" alt="Screenshot 2026-12-18 084223" src="https://github.com/user-attachments/assets/a968e2a8-94e5-4d1c-a06c-9112f747c490" />
+)
 
 ### Dashboard
-![BookVault Dashboard](screenshots/dashboard.png)
+![BookVault Dashboard](<img width="1908" height="955" alt="Screenshot 2026-12-18 085044" src="https://github.com/user-attachments/assets/1f6cf685-acd9-45e2-8a9a-c41f70f4506f" />
+)
 
 ### Books Management
-![Books Management](screenshots/books.png)
+![Books Management](<img width="1906" height="959" alt="Screenshot 2026-12-18 085231" src="https://github.com/user-attachments/assets/c7d08a15-c8da-4b23-990c-7802a4a62f39" />
+)
 
 ### Categories Management
-![Categories Management](screenshots/categories.png)
+![Categories Management](<img width="1908" height="950" alt="Screenshot 2026-12-18 085326" src="https://github.com/user-attachments/assets/729312fd-2081-4548-b9c5-e037fc52cf75" />
+)
 
 ### Members Management
-![Members Management](screenshots/members.png)
+![Members Management](<img width="1908" height="958" alt="Screenshot 2026-12-18 085431" src="https://github.com/user-attachments/assets/673e98d9-4b75-42ed-9572-cb473b80afa3" />
+)
 
 ### Borrowing Transactions
-![Borrowing Transactions](screenshots/transactions.png)
+![Borrowing Transactions](<img width="1908" height="958" alt="Screenshot 2026-12-18 085431" src="https://github.com/user-attachments/assets/b0442fc9-2e48-401f-a113-2224fc4427c8" />
+)
 
 ### Issue Book
-![Issue Book](screenshots/issue-book.png)
+![Issue Book](<img width="1908" height="957" alt="Screenshot 2026-12-18 090123" src="https://github.com/user-attachments/assets/fcd0e138-1141-47fe-a4a2-1d07e2a13e80" />
+)
 
 ## Security Notes
 
