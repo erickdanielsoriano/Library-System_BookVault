@@ -234,11 +234,8 @@ Library-System_BookVault/
 ```
 ##System Screenshots
 
-
-## System Screenshots
-
 ### Login Page
-![BookVault Login](<img width="1908" height="955" alt="Screenshot 2026-12-18 084223" src="https://github.com/user-attachments/assets/188097fa-a618-4848-af8d-73adcdd8b526" />)
+![BookVault Login](Screenshot 2026-12-18 084223)
 
 ### Dashboard
 ![BookVault Dashboard](<img width="1908" height="955" alt="Screenshot 2026-12-18 085044" src="https://github.com/user-attachments/assets/1f6cf685-acd9-45e2-8a9a-c41f70f4506f" />
