@@ -232,7 +232,7 @@ Library-System_BookVault/
 ├── package-lock.json
 └── README.md
 ```
-##System Screenshots
+## System Screenshots
 
 ### Login Page
 ![BookVault Login](screenshots/login.png)
