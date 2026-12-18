@@ -235,7 +235,8 @@ Library-System_BookVault/
 ##System Screenshots
 
 ### Login Page
-![BookVault Login](screenshots/login.png)
+![BookVault Login](<img width="1908" height="955" alt="login" src="https://github.com/user-attachments/assets/ce91ade2-8fd3-4988-b0f3-15815563b9fc" />
+)
 
 ### Dashboard
 ![BookVault Dashboard](screenshots/dashboard.png)
@@ -254,10 +255,6 @@ Library-System_BookVault/
 
 ### Issue Book
 ![Issue Book](screenshots/issue-book.png)
-
-### Issue Book
-![Issue Book](<img width="1908" height="957" alt="Screenshot 2026-12-18 090123" src="https://github.com/user-attachments/assets/fcd0e138-1141-47fe-a4a2-1d07e2a13e80" />
-)
 
 ## Security Notes
 
