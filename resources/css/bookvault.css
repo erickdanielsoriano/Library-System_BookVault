@@ -1,0 +1,572 @@
+.bookvault-login {
+    min-height: 100vh;
+    background-color: #08090d;
+    background-image: url('/images/bookvault-library-background.png');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow-x: hidden;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.bookvault-login::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(90deg, rgba(3, 4, 8, .94), rgba(7, 7, 12, .72) 48%, rgba(4, 4, 8, .88)), linear-gradient(0deg, rgba(19, 0, 5, .7), transparent 55%);
+}
+
+.bookvault-login::after {
+    content: '';
+    position: fixed;
+    width: 48vw;
+    height: 48vw;
+    left: -25vw;
+    bottom: -34vw;
+    pointer-events: none;
+    background: radial-gradient(circle, rgba(151, 0, 30, .18), transparent 68%);
+}
+
+.bookvault-header,
+.bookvault-main,
+.bookvault-footer {
+    position: relative;
+    z-index: 1;
+}
+
+.bookvault-header {
+    min-height: 81px;
+    padding: 0 6.2%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(218, 13, 48, .72);
+    background: rgba(0, 0, 0, .28);
+}
+
+.bookvault-brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    color: #f5f5f5;
+    text-decoration: none;
+    font: 800 28px 'Plus Jakarta Sans';
+    letter-spacing: -1px;
+}
+
+.bookvault-brand > span > span,
+.bookvault-header p b,
+.bookvault-footer b {
+    color: #e40c35;
+}
+
+.bookvault-brand-mark {
+    width: 52px;
+    height: 39px;
+    fill: #e40c35;
+    stroke: #ff4058;
+    stroke-width: 1.4;
+    stroke-linejoin: round;
+    filter: drop-shadow(0 3px 7px rgba(206, 0, 38, .24));
+    transition: transform .35s ease;
+}
+
+.bookvault-brand:hover .bookvault-brand-mark {
+    transform: translateY(-2px);
+}
+
+.bookvault-header p {
+    margin: 0;
+    color: #d5d5d8;
+    font-size: 17px;
+}
+
+.bookvault-header p b,
+.bookvault-footer b {
+    padding: 0 8px;
+}
+
+.bookvault-main {
+    flex: 1;
+    width: min(1110px, 88%);
+    margin: 0 auto;
+    padding: 45px 0 38px;
+    display: grid;
+    grid-template-columns: 1.08fr .92fr;
+    align-items: center;
+    gap: 7%;
+}
+
+.bookvault-intro {
+    text-align: center;
+    animation: bookvault-rise .8s ease both;
+}
+
+.bookvault-hero-mark {
+    width: min(250px, 60vw);
+    height: auto;
+    margin: 0 auto 12px;
+    display: block;
+    filter: drop-shadow(0 8px 16px rgba(152, 0, 30, .24));
+    animation: bookvault-breathe 5s ease-in-out infinite;
+}
+
+.bookvault-intro h1 {
+    margin: 0;
+    color: #e90d34;
+    font: 800 clamp(49px, 5.5vw, 78px) / .9 'Plus Jakarta Sans';
+    letter-spacing: -4px;
+}
+
+.bookvault-intro h1 span {
+    color: #fafafa;
+}
+
+.bookvault-tagline {
+    margin: 20px 0 15px;
+    color: #e7e7ea;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.bookvault-divider {
+    width: min(310px, 78%);
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.bookvault-divider > span {
+    height: 1px;
+    flex: 1;
+    background: rgba(226, 19, 52, .76);
+}
+
+.bookvault-divider svg {
+    width: 25px;
+    height: 25px;
+    fill: none;
+    stroke: #ededee;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.bookvault-subtitle {
+    margin: 14px 0 34px;
+    color: #c9c9ce;
+    font-size: 17px;
+    font-style: italic;
+}
+
+.bookvault-features {
+    display: flex;
+    justify-content: center;
+}
+
+.bookvault-features > div {
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+    color: #e7e7e9;
+    font-size: 14px;
+    line-height: 1.18;
+}
+
+.bookvault-features > div + div {
+    border-left: 1px solid rgba(208, 208, 212, .38);
+}
+
+.bookvault-features svg {
+    width: 29px;
+    height: 29px;
+    fill: none;
+    stroke: #f5f5f5;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.bookvault-card {
+    width: min(466px, 100%);
+    justify-self: end;
+    padding: 30px 39px 25px;
+    text-align: center;
+    background: linear-gradient(145deg, rgba(24, 18, 22, .88), rgba(8, 9, 13, .86));
+    border: 1px solid rgba(226, 19, 52, .82);
+    border-radius: 23px;
+    box-shadow: 0 22px 55px rgba(0, 0, 0, .35), inset 0 1px rgba(255, 255, 255, .07);
+    backdrop-filter: blur(14px);
+    animation: bookvault-rise .8s .12s ease both;
+}
+
+.bookvault-user-icon {
+    width: 82px;
+    height: 82px;
+    margin: 0 auto 10px;
+    fill: none;
+    stroke: #f02043;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.bookvault-card h2 {
+    margin: 0;
+    font: 800 41px / 1 'Plus Jakarta Sans';
+}
+
+.bookvault-lead {
+    margin: 10px 0 20px;
+    color: #adadb2;
+    font-size: 16px;
+}
+
+.bookvault-alert {
+    margin-bottom: 12px;
+    padding: 9px;
+    color: #ffb4c1;
+    background: rgba(177, 0, 35, .18);
+    border: 1px solid rgba(239, 44, 78, .55);
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.bookvault-success {
+    margin-bottom: 12px;
+    padding: 9px;
+    color: #ffd5dc;
+    background: rgba(123, 0, 29, .2);
+    border: 1px solid rgba(226, 19, 52, .58);
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.bookvault-field {
+    height: 55px;
+    margin: 13px 0;
+    display: flex;
+    align-items: center;
+    border: 1px solid rgba(180, 180, 188, .36);
+    border-radius: 12px;
+    background: rgba(0, 0, 0, .26);
+    transition: border-color .25s ease, box-shadow .25s ease, background .25s ease;
+}
+
+.bookvault-field:focus-within {
+    background: rgba(0, 0, 0, .38);
+    border-color: rgba(240, 30, 65, .9);
+    box-shadow: 0 0 0 3px rgba(222, 12, 49, .12);
+}
+
+.bookvault-field > svg {
+    width: 22px;
+    height: 22px;
+    margin: 0 16px;
+    flex: 0 0 22px;
+    fill: none;
+    stroke: #e8e8eb;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.bookvault-field input {
+    min-width: 0;
+    flex: 1;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    background: transparent !important;
+    border: 0 !important;
+    outline: 0;
+    box-shadow: none !important;
+    font-size: 16px;
+}
+
+.bookvault-field input::placeholder {
+    color: #9a9aa1;
+}
+
+.bookvault-toggle {
+    width: 26px;
+    height: 26px;
+    margin: 0 13px 0 8px;
+    padding: 2px;
+    color: #a5a5aa;
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+.bookvault-toggle svg {
+    width: 21px;
+    height: 21px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.bookvault-toggle .eye-hide,
+.bookvault-toggle.is-visible .eye-show {
+    display: none;
+}
+
+.bookvault-toggle.is-visible .eye-hide {
+    display: block;
+}
+
+.bookvault-submit {
+    width: 100%;
+    height: 53px;
+    margin-top: 7px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    color: #fff;
+    background: linear-gradient(100deg, #e90932, #b90028);
+    border: 0;
+    border-radius: 12px;
+    box-shadow: 0 8px 18px rgba(139, 0, 30, .24);
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 700;
+    transition: transform .2s ease, filter .2s ease, box-shadow .2s ease;
+}
+
+.bookvault-submit:hover {
+    filter: brightness(1.08);
+    transform: translateY(-2px);
+    box-shadow: 0 11px 22px rgba(139, 0, 30, .32);
+}
+
+.bookvault-submit svg,
+.bookvault-create svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.bookvault-or {
+    margin: 18px 0 14px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #99999f;
+}
+
+.bookvault-or span {
+    height: 1px;
+    flex: 1;
+    background: rgba(190, 190, 195, .22);
+}
+
+.bookvault-create {
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #e9e9eb;
+    text-decoration: none;
+    border: 1px solid rgba(185, 185, 191, .38);
+    border-radius: 11px;
+    transition: border-color .2s ease, background .2s ease;
+}
+
+.bookvault-create:hover {
+    background: rgba(214, 0, 40, .08);
+    border-color: rgba(240, 30, 65, .75);
+}
+
+.bookvault-register-prompt {
+    margin: 10px 0 0;
+    color: #96969c;
+    font-size: 12px;
+}
+
+.bookvault-register-prompt a {
+    color: #f02649;
+    font-weight: 700;
+}
+
+.bookvault-footer {
+    min-height: 51px;
+    padding: 0 2.8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #cfcfd3;
+    background: rgba(0, 0, 0, .64);
+    border-top: 1px solid rgba(124, 29, 46, .72);
+    font-size: 12px;
+}
+
+.bookvault-footer strong {
+    color: #d8d8dc;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+@keyframes bookvault-rise {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bookvault-breathe {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-3px); }
+}
+
+@media (max-width: 850px) {
+    .bookvault-main { grid-template-columns: 1fr; gap: 34px; padding: 38px 0; }
+    .bookvault-card { justify-self: center; }
+    .bookvault-intro { max-width: 600px; margin: auto; }
+    .bookvault-header { padding: 0 5%; }
+}
+
+@media (max-width: 560px) {
+    .bookvault-header { min-height: 67px; }
+    .bookvault-brand { gap: 9px; font-size: 22px; }
+    .bookvault-brand-mark { width: 43px; }
+    .bookvault-header p { font-size: 13px; }
+    .bookvault-main { width: 92%; padding: 29px 0; }
+    .bookvault-hero-mark { width: 205px; margin-bottom: 3px; }
+    .bookvault-intro h1 { font-size: 52px; }
+    .bookvault-tagline { font-size: 12px; letter-spacing: 2px; }
+    .bookvault-divider { width: 220px; }
+    .bookvault-subtitle { margin-bottom: 24px; font-size: 14px; }
+    .bookvault-features > div { width: 33%; font-size: 12px; }
+    .bookvault-features svg { width: 24px; height: 24px; }
+    .bookvault-card { padding: 25px 20px 20px; border-radius: 20px; }
+    .bookvault-card h2 { font-size: 34px; }
+    .bookvault-footer { min-height: 60px; flex-wrap: wrap; gap: 8px; padding: 10px 4%; font-size: 10px; }
+    .bookvault-footer strong { width: 100%; order: 3; text-align: center; font-size: 10px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .bookvault-intro,
+    .bookvault-card,
+    .bookvault-hero-mark { animation: none; }
+    .bookvault-submit,
+    .bookvault-field,
+    .bookvault-create { transition: none; }
+}
+
+/* Shared premium controls for the authenticated BookVault workspace. */
+.btn,
+.register-submit,
+.login-submit,
+.bookvault-submit,
+.search-form button,
+.bookvault-create {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    transition: transform .2s ease, filter .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+
+.btn::before,
+.register-submit::before,
+.login-submit::before,
+.bookvault-submit::before,
+.search-form button::before,
+.bookvault-create::before {
+    content: '';
+    position: absolute;
+    inset: 1px 1px auto;
+    height: 48%;
+    border-radius: inherit;
+    background: linear-gradient(180deg, rgba(255, 255, 255, .2), transparent);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.btn,
+.register-submit,
+.login-submit,
+.bookvault-submit,
+.search-form button {
+    background: linear-gradient(105deg, #ef173d 0%, #c6072d 58%, #a70025 100%);
+    border-color: rgba(255, 93, 117, .55);
+    box-shadow: 0 5px 12px rgba(111, 0, 25, .2), inset 0 1px rgba(255, 255, 255, .2);
+}
+
+.btn:hover,
+.register-submit:hover,
+.login-submit:hover,
+.bookvault-submit:hover,
+.search-form button:hover,
+.bookvault-create:hover {
+    filter: brightness(1.08);
+    transform: translateY(-2px);
+    box-shadow: 0 9px 17px rgba(111, 0, 25, .28), inset 0 1px rgba(255, 255, 255, .24);
+}
+
+.btn:active,
+.register-submit:active,
+.login-submit:active,
+.bookvault-submit:active,
+.search-form button:active,
+.bookvault-create:active {
+    transform: translateY(1px) scale(.985);
+    transition-duration: .08s;
+}
+
+.btn:focus-visible,
+.register-submit:focus-visible,
+.login-submit:focus-visible,
+.bookvault-submit:focus-visible,
+.search-form button:focus-visible,
+.bookvault-create:focus-visible {
+    outline: 2px solid rgba(255, 116, 139, .9);
+    outline-offset: 3px;
+}
+
+.bookvault-create {
+    background: linear-gradient(145deg, rgba(70, 22, 31, .62), rgba(9, 9, 13, .86));
+    box-shadow: inset 0 1px rgba(255, 255, 255, .12), 0 4px 11px rgba(0, 0, 0, .18);
+}
+
+.btn.secondary {
+    color: #f5f5f6;
+    background: linear-gradient(145deg, #313138, #17171d);
+    border-color: rgba(221, 221, 226, .28);
+}
+
+.btn.danger {
+    color: #fff;
+    background: linear-gradient(105deg, #d8153a, #8d1029);
+    border-color: rgba(255, 111, 132, .45);
+}
+
+.bookvault-create::before {
+    height: 42%;
+    background: linear-gradient(180deg, rgba(255, 255, 255, .11), transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btn,
+    .register-submit,
+    .login-submit,
+    .bookvault-submit,
+    .search-form button,
+    .bookvault-create { transition: none; }
+}

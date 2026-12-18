@@ -1,0 +1,267 @@
+.bookvault-register {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 30px;
+    color: #fff;
+    background-color: #08090d;
+    background-image: linear-gradient(90deg, rgba(3, 4, 8, .9), rgba(7, 7, 12, .62), rgba(4, 4, 8, .86)), url('/images/bookvault-library-background.png');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.bookvault-register::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(circle at 50% 45%, transparent 24%, rgba(8, 0, 4, .28) 100%);
+}
+
+.bookvault-register .register-card {
+    width: min(520px, 100%);
+    position: relative;
+    z-index: 1;
+    padding: 30px 40px 25px;
+    color: #f7f7f8;
+    background: linear-gradient(145deg, rgba(24, 18, 22, .9), rgba(7, 8, 12, .88));
+    border: 1px solid rgba(235, 21, 57, .82);
+    border-radius: 24px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .42), inset 0 1px rgba(255, 255, 255, .08);
+    backdrop-filter: blur(14px);
+    animation: bookvault-register-rise .75s ease both;
+}
+
+.bookvault-register .register-header {
+    text-align: center;
+}
+
+.bookvault-register .register-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+    color: #f6f6f7;
+    text-decoration: none;
+    font: 800 24px 'Plus Jakarta Sans';
+    letter-spacing: -1px;
+}
+
+.bookvault-register .register-brand > span > span {
+    color: #ec1238;
+}
+
+.register-brand-mark {
+    width: 45px;
+    height: 33px;
+    fill: #e40c35;
+    stroke: #ff4058;
+    stroke-width: 1.4;
+    stroke-linejoin: round;
+}
+
+.bookvault-register .register-icon {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 15px;
+    display: block;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    fill: none;
+    stroke: #f02043;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.bookvault-register .register-header h1 {
+    margin: 0;
+    color: #f8f8f9;
+    font: 800 32px / 1.1 'Plus Jakarta Sans';
+}
+
+.bookvault-register .register-header p {
+    margin: 10px 0 23px;
+    color: #b7b7bd;
+    font-size: 16px;
+}
+
+.bookvault-register .register-alert {
+    margin-bottom: 13px;
+    padding: 9px;
+    color: #ffb4c1;
+    background: rgba(177, 0, 35, .18);
+    border: 1px solid rgba(239, 44, 78, .55);
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.bookvault-register .register-input {
+    height: 55px;
+    margin: 13px 0 0;
+    display: flex;
+    align-items: center;
+    border: 1px solid rgba(180, 180, 188, .36);
+    border-radius: 12px;
+    background: rgba(0, 0, 0, .27);
+    transition: border-color .25s ease, box-shadow .25s ease, background .25s ease;
+}
+
+.bookvault-register .register-input:focus-within {
+    background: rgba(0, 0, 0, .38);
+    border-color: rgba(240, 30, 65, .9);
+    box-shadow: 0 0 0 3px rgba(222, 12, 49, .12);
+}
+
+.bookvault-register .register-input > svg {
+    width: 22px;
+    height: 22px;
+    margin: 0 16px;
+    flex: 0 0 22px;
+    fill: none;
+    stroke: #e8e8eb;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.bookvault-register .register-input input {
+    min-width: 0;
+    flex: 1;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    background: transparent !important;
+    border: 0 !important;
+    outline: 0;
+    box-shadow: none !important;
+    font-size: 16px;
+}
+
+.bookvault-register .register-input input::placeholder {
+    color: #9a9aa1;
+}
+
+.bookvault-register .register-toggle {
+    width: 26px;
+    height: 26px;
+    margin: 0 13px 0 8px;
+    padding: 2px;
+    color: #a5a5aa;
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+.bookvault-register .register-toggle svg {
+    width: 21px;
+    height: 21px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.bookvault-register .register-toggle .eye-hide,
+.bookvault-register .register-toggle.is-visible .eye-show {
+    display: none;
+}
+
+.bookvault-register .register-toggle.is-visible .eye-hide {
+    display: block;
+}
+
+.bookvault-register .field-error {
+    margin: 5px 0 0 4px;
+    color: #ff9dae;
+    font-size: 12px;
+}
+
+.bookvault-register .field-error[hidden] {
+    display: none;
+}
+
+.bookvault-register .register-submit {
+    min-height: 53px;
+    margin-top: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    color: #fff;
+    background: linear-gradient(105deg, #ef173d 0%, #c6072d 58%, #a70025 100%);
+    border: 1px solid rgba(255, 93, 117, .55);
+    border-radius: 12px;
+    box-shadow: 0 8px 18px rgba(111, 0, 25, .28), inset 0 1px rgba(255, 255, 255, .2);
+    font-size: 18px;
+}
+
+.bookvault-register .register-submit::before {
+    content: '';
+    position: absolute;
+    inset: 1px 1px auto;
+    height: 48%;
+    border-radius: inherit;
+    background: linear-gradient(180deg, rgba(255, 255, 255, .2), transparent);
+    pointer-events: none;
+}
+
+.bookvault-register .register-submit:hover {
+    filter: brightness(1.08);
+    transform: translateY(-2px);
+    box-shadow: 0 11px 22px rgba(111, 0, 25, .36), inset 0 1px rgba(255, 255, 255, .24);
+}
+
+.bookvault-register .register-submit:active {
+    transform: translateY(1px) scale(.985);
+}
+
+.bookvault-register .register-submit svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.bookvault-register .register-footer {
+    margin: 19px 0 0;
+    color: #a1a1a7;
+    font-size: 14px;
+}
+
+.bookvault-register .register-footer a {
+    color: #f02649;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.bookvault-register .register-footer a:hover {
+    text-decoration: underline;
+}
+
+@keyframes bookvault-register-rise {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 560px) {
+    .bookvault-register { padding: 16px; }
+    .bookvault-register .register-card { padding: 27px 21px 23px; border-radius: 20px; }
+    .bookvault-register .register-header h1 { font-size: 28px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .bookvault-register .register-card { animation: none; }
+    .bookvault-register .register-input { transition: none; }
+}
