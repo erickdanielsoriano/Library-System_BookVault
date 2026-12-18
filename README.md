@@ -1,74 +1,78 @@
 # BookVault – Library Management System
 
-A Laravel-based web application for managing a library's book collection, categories, registered members, and borrowing transactions. BookVault provides an authenticated workspace for library staff or administrators to organize books, monitor inventory, issue books, record returns, and track borrowing status.
-
-> **Project note:** This README is based on the current BookVault screens shared for this conversation. Confirm the exact PHP/Laravel versions and database settings from the latest project files before publishing.
+BookVault is a Laravel-based web application designed to simplify library operations. It provides a centralized platform for managing books, categories, registered members, and borrowing transactions. The system helps library administrators and staff organize book collections, monitor inventory, process book borrowing and returns, and track transaction statuses.
 
 ## Features
 
 ### Authentication
-- Sign in to access the library workspace.
-- Create a user account.
-- Authenticated access to the system's management pages.
+- User registration and login.
+- Secure authentication and session management.
+- Role-based access for administrators and staff.
 
 ### Dashboard
-- View total books, available books, borrowed books, and total members.
-- Review recent borrowing transactions.
-- View the most-borrowed books.
-- See a library availability overview.
-- Access the Issue Book action from the dashboard.
+- Overview of total books, available books, borrowed books, and registered members.
+- Recent borrowing transactions.
+- Most-borrowed books overview.
+- Library book availability summary.
+- Quick access to book issuance.
 
 ### Books Management
-- Add new book records.
-- View the book list and book information.
-- Edit and delete book records.
-- Store book title, author, publication year, and availability information.
-- Upload and display book cover images when available.
+- Add, view, edit, and delete book records.
+- Manage book titles, authors, publication years, and categories.
+- Upload and display book cover images.
 - Search books by title or author.
+- Monitor book availability and inventory.
 
 ### Categories Management
 - Add, view, edit, and delete book categories.
-- Search categories.
-- View category descriptions and the number of books assigned to each category.
+- Search and organize categories.
+- Manage category descriptions.
+- View the number of books assigned to each category.
 
 ### Members Management
-- Register new library members.
+- Register and manage library members.
 - Search and view member records.
-- View and edit member information.
-- Delete member records when permitted by the system.
-- Track member information such as member ID, name, email address, phone number, address, joined date, and account status.
-- Identify active and inactive members.
+- Edit and update member information.
+- Manage member profiles and details.
+- Generate and track member ID numbers.
+- Monitor active and inactive member status.
 
 ### Borrowing and Transactions
 - Issue books to registered members.
-- View transaction records.
-- Search transactions by member or book.
-- Filter transactions by All, Borrowed, Returned, and Overdue status.
-- Record book returns.
-- Extend a borrowing due date.
-- Monitor borrowed, returned, and overdue transactions.
+- Select members and books when creating borrowing transactions.
+- Specify the borrowing quantity.
+- View and search borrowing records.
+- Filter transactions by Borrowed, Returned, and Overdue status.
+- Process book returns.
+- Extend borrowing due dates.
+- Monitor borrowing history and transaction details.
 
 ## Technology Stack
 
-The project is built with Laravel and PHP. It uses a database configured through Laravel's environment settings, such as MySQL or MariaDB for a local development setup. The exact framework and dependency versions should be checked in `composer.json` and `composer.lock` in the latest project copy.
-
-Common project tools include:
-- PHP and Composer for the Laravel backend and dependencies.
-- Laravel Artisan for application and database commands.
-- MySQL or MariaDB for database storage, when configured in `.env`.
-- Node.js and npm for frontend assets, when the project includes a Vite build setup.
+| Technology | Purpose |
+|---|---|
+| PHP | Backend programming language |
+| Laravel | Web application framework |
+| MySQL / MariaDB | Database management |
+| Blade | Server-side templating |
+| HTML5 and CSS3 | Page structure and styling |
+| JavaScript | Interactive user interface |
+| Vite | Frontend asset bundling |
+| Node.js and npm | Frontend dependency management |
+| Composer | PHP dependency management |
 
 ## System Requirements
 
-Check the latest project's `composer.json` and `package.json` for exact version requirements. A typical local Laravel development setup needs:
+The following software is required to run BookVault locally:
 
-- PHP version supported by the project's Laravel dependencies.
-- Composer.
-- MySQL or MariaDB, if using the MySQL database connection.
-- Node.js and npm, if frontend assets are built with Vite.
-- A web browser.
+- PHP version compatible with the project's Laravel dependencies.
+- Composer
+- MySQL or MariaDB
+- Node.js and npm
+- A modern web browser
+- XAMPP or another local PHP and database environment (recommended for local development)
 
-You can check installed tools with:
+Check your installed versions using:
 
 ```bash
 php -v
@@ -79,20 +83,20 @@ npm --version
 
 ## Installation Guide
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/erickdanielsoriano/bookvault-library-management-system.git
-cd bookvault-library-management-system
+git clone https://github.com/erickdanielsoriano/Library-System_BookVault.git
+cd Library-System_BookVault
 ```
 
-### 2. Install PHP dependencies
+### 2. Install PHP Dependencies
 
 ```bash
 composer install
 ```
 
-### 3. Create the environment file
+### 3. Set Up the Environment File
 
 For Windows PowerShell:
 
@@ -106,15 +110,17 @@ For macOS, Linux, or Git Bash:
 cp .env.example .env
 ```
 
-### 4. Generate the application key
+### 4. Generate the Application Key
 
 ```bash
 php artisan key:generate
 ```
 
-### 5. Configure the database
+### 5. Configure the Database
 
-Create an empty database in MySQL/MariaDB (for example, `bookvault`) and update the database values in your local `.env` file. Example configuration:
+Create a database named `bookvault` using MySQL or MariaDB.
+
+Update the database configuration in your `.env` file:
 
 ```env
 DB_CONNECTION=mysql
@@ -125,102 +131,117 @@ DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-Use the database username and password configured on your own computer. Do not publish your real `.env` file or credentials.
+Use the database credentials configured on your local computer. Keep your actual `.env` file private.
 
-### 6. Run database migrations
+### 6. Run Database Migrations
 
 ```bash
 php artisan migrate
 ```
 
-This creates the database tables defined by the project's migrations. If the project includes seeders for sample records, review them first and run them only when appropriate:
+This command creates the necessary database tables for the application.
+
+To populate the database with sample users, categories, and books, you may also run:
 
 ```bash
 php artisan db:seed
 ```
 
-Do not run destructive reset commands such as `php artisan migrate:fresh` on a database containing data you need to keep.
+Run the seeder only when appropriate for a new or development database.
 
-### 7. Link public storage (if book covers use Laravel's public disk)
+### 7. Link Public Storage
 
 ```bash
 php artisan storage:link
 ```
 
-### 8. Install and build frontend assets (if the project uses Vite)
+This enables the application to display uploaded files stored on Laravel's public disk.
+
+### 8. Install and Build Frontend Assets
 
 ```bash
 npm install
 npm run build
 ```
 
-For frontend development with Vite, use a second terminal:
+For frontend development, run:
 
 ```bash
 npm run dev
 ```
 
-### 9. Start the Laravel development server
+### 9. Start the Application
 
 ```bash
 php artisan serve
 ```
 
-Open the local URL shown in the terminal, commonly `http://127.0.0.1:8000`.
+Open the local URL provided by Laravel, usually:
+
+```text
+http://127.0.0.1:8000
+```
 
 ## How to Use
 
-1. Start the application and open it in a browser.
-2. Sign in with an account configured for your local database, or create an account through the registration page if registration is enabled.
-3. Use the Dashboard to review book availability, member totals, and recent transactions.
-4. Open **Books** to add, search, view, edit, or remove book records.
-5. Open **Categories** to organize books by category.
-6. Open **Members** to register and maintain library member records.
-7. Open **Transactions** and choose **Issue Book** to record a borrowing transaction.
-8. Use the transaction actions to record a return or extend a due date.
-9. Use the transaction filters to review borrowed, returned, and overdue records.
-
-The exact actions available to each account may depend on the roles and permissions configured in the application.
+1. Open BookVault in your web browser.
+2. Sign in using an existing account or register a new account.
+3. Access the Dashboard to view library statistics and recent activities.
+4. Navigate to Books to add, search, view, edit, and manage book records.
+5. Use Categories to organize books by classification.
+6. Open Members to register and manage library members.
+7. Navigate to Transactions to view borrowing records.
+8. Select Issue Book to create a borrowing transaction.
+9. Use the Return action to process returned books.
+10. Use the Extend action to adjust borrowing due dates.
+11. Filter transactions to monitor borrowed, returned, and overdue books.
 
 ## Project Structure
 
-The folders below are typical Laravel project locations. The exact files and subfolders depend on the current source code.
-
 ```text
-bookvault-library-management-system/
-├── app/                 # Models, controllers, and application logic
-├── bootstrap/           # Laravel bootstrapping files
-├── config/              # Application configuration
+Library-System_BookVault/
+├── app/
+│   ├── Http/
+│   │   ├── Controllers/
+│   │   ├── Middleware/
+│   │   └── Requests/
+│   ├── Models/
+│   └── Providers/
+├── bootstrap/
+├── config/
 ├── database/
-│   ├── migrations/      # Database table and schema changes
-│   ├── factories/       # Model factories, if present
-│   └── seeders/         # Optional sample data seeders
-├── public/              # Public entry point and public assets
+│   ├── factories/
+│   ├── migrations/
+│   └── seeders/
+├── public/
+│   ├── css/
+│   └── images/
 ├── resources/
-│   ├── css/             # Stylesheets
-│   ├── js/              # JavaScript assets
-│   └── views/           # Blade templates, if used
-├── routes/              # Web and API routes
-├── storage/             # Logs and uploaded/generated files
-├── tests/               # Automated tests, if present
-├── .env.example         # Example environment configuration
-├── .gitignore           # Files and folders excluded from Git
-├── artisan              # Laravel command-line entry point
-├── composer.json        # PHP dependencies and project metadata
-└── README.md            # Project documentation
+│   ├── css/
+│   ├── js/
+│   └── views/
+├── routes/
+├── storage/
+├── tests/
+├── .env.example
+├── .gitignore
+├── artisan
+├── composer.json
+├── composer.lock
+├── package.json
+├── package-lock.json
+└── README.md
 ```
-
-## System Screenshots
 
 ## Security Notes
 
-- Never commit `.env`, passwords, database credentials, API keys, or other secrets.
-- Commit `.env.example` with placeholder values only.
-- Keep `vendor/` and `node_modules/` out of Git unless your project has a specific reason to include them.
-- Make sure `.gitignore` excludes environment files and generated dependencies.
-- Do not publish real member personal information in screenshots or sample data.
-- Use a strong application key in each local or deployed environment.
-- Before deploying publicly, configure production environment settings and disable debug output.
+- Never upload `.env` files, passwords, API keys, or database credentials.
+- Keep `.env.example` updated with sample configuration values only.
+- Do not commit the `vendor` and `node_modules` directories.
+- Keep private member information out of publicly shared screenshots and sample data.
+- Generate a unique application key for each environment.
+- Disable debug mode when deploying the application to production.
+- Review sample accounts and seed data before using the system outside a development environment.
 
 ## Academic Project Information
 
@@ -231,11 +252,12 @@ bookvault-library-management-system/
 | Course / Program | BS in Information Technology |
 | Institution | Eastern Visayas State University (EVSU) |
 | Instructor / Adviser | OGRIMEN, VIENMAR S. |
-| Academic Year | 2026-2027 |
-| Repository | https://github.com/erickdanielsoriano/Library-System_BookVault |
+| Academic Year | 2026–2027 |
+| GitHub Username | erickdanielsoriano |
+| Repository | [BookVault – GitHub Repository](https://github.com/erickdanielsoriano/Library-System_BookVault) |
 
 ## License
 
-### License
+This project was developed for academic purposes as part of a Bachelor of Science in Information Technology program.
 
-This project was developed for academic purposes as part of a BS Information Technology project. The use, modification, and distribution of this project should follow the academic policies and requirements of the institution and instructor. Permission should be obtained from the project developer before redistributing or using the project for purposes beyond academic evaluation.
+No separate open-source license is currently granted for this project. Its use, modification, and distribution beyond academic evaluation require prior permission from the project developer and must comply with the institution's academic policies.
